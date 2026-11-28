@@ -24,3 +24,5 @@ Tunnel is live: https://pattern-ability-tomato-python.trycloudflare.com
 [boot 18:00:59Z] first publish done
 [boot 18:00:59Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 18:01:02Z] restore settled: ok
+[boot 18:01:02Z] TextNow app window started
