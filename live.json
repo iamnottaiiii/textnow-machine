@@ -1,12 +1,12 @@
 {
-  "url": "https://authors-formation-offshore-nuts.trycloudflare.com/vnc.html?autoconnect=true&password=bjvfi-live&resize=scale",
+  "url": "https://reactions-belly-accordance-rides.trycloudflare.com/vnc.html?autoconnect=true&password=bjvfi-live&resize=scale",
   "started": "2026-11-20T16:18:58.181651+00:00",
-  "heartbeat": "2026-11-28T12:55:27.659198+00:00",
+  "heartbeat": "2026-11-28T12:57:49.552734+00:00",
   "state": "live",
   "build": "textnow-machine",
-  "restore": "ok",
+  "restore": "pending",
   "ts": "datacenter direct",
   "peers": "none",
-  "chain": "dispatch to iamnottaiiii/textnow-machine at 2026-11-28T12:55:17Z UTC, HTTP 204",
-  "ip": "51.57.153.116"
+  "chain": "pending: self-dispatch fires at 300 minutes",
+  "ip": "48.214.151.133"
 }
