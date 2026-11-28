@@ -1,4 +1,4 @@
-[boot 17:58:22Z] engine started
+[boot 23:01:27Z] engine started
 
 Running kernel seems to be up-to-date.
 
@@ -12,17 +12,12 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-[boot 17:59:03Z] packages ready
+[boot 23:01:44Z] packages ready
 Tailnet join failed, browsing keeps the datacenter IP
 backend error: invalid key: API key does not exist
 No exit node found on the tailnet, browsing keeps the datacenter IP
-[boot 18:00:44Z] routing settled: datacenter direct
+[boot 23:03:28Z] routing settled: datacenter direct
 PORT=5900
-[boot 18:00:52Z] screen stack up
-[boot 18:00:52Z] tunnel attempt 1
-Tunnel is live: https://pattern-ability-tomato-python.trycloudflare.com
-[boot 18:00:59Z] first publish done
-[boot 18:00:59Z] restore: verifying the saved archive before touching the live home
-Saved profile restored
-[boot 18:01:02Z] restore settled: ok
-[boot 18:01:02Z] TextNow app window started
+[boot 23:03:37Z] screen stack up
+[boot 23:03:37Z] tunnel attempt 1
+Tunnel is live: https://farmers-professor-promotional-compute.trycloudflare.com
