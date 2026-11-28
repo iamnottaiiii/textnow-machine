@@ -21,3 +21,6 @@ PORT=5900
 [boot 23:03:37Z] screen stack up
 [boot 23:03:37Z] tunnel attempt 1
 Tunnel is live: https://farmers-professor-promotional-compute.trycloudflare.com
+[boot 23:03:43Z] first publish done
+[boot 23:03:43Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
