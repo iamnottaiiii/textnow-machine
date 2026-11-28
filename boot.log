@@ -24,3 +24,5 @@ Tunnel is live: https://farmers-professor-promotional-compute.trycloudflare.com
 [boot 23:03:43Z] first publish done
 [boot 23:03:43Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 23:03:46Z] restore settled: ok
+[boot 23:03:46Z] TextNow app window started
