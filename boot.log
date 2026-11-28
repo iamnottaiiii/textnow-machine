@@ -21,3 +21,6 @@ PORT=5900
 [boot 18:00:52Z] screen stack up
 [boot 18:00:52Z] tunnel attempt 1
 Tunnel is live: https://pattern-ability-tomato-python.trycloudflare.com
+[boot 18:00:59Z] first publish done
+[boot 18:00:59Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
