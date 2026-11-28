@@ -21,3 +21,6 @@ PORT=5900
 [boot 12:57:45Z] screen stack up
 [boot 12:57:45Z] tunnel attempt 1
 Tunnel is live: https://reactions-belly-accordance-rides.trycloudflare.com
+[boot 12:57:50Z] first publish done
+[boot 12:57:50Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
