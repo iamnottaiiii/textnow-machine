@@ -24,3 +24,5 @@ Tunnel is live: https://kernel-broadcasting-wires-supplier.trycloudflare.com
 [boot 19:13:06Z] first publish done
 [boot 19:13:06Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 19:13:10Z] restore settled: ok
+[boot 19:13:10Z] TextNow app window started
