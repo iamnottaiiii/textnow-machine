@@ -21,3 +21,6 @@ PORT=5900
 [boot 14:10:44Z] screen stack up
 [boot 14:10:44Z] tunnel attempt 1
 Tunnel is live: https://airplane-afternoon-sheet-publishing.trycloudflare.com
+[boot 14:10:51Z] first publish done
+[boot 14:10:51Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
