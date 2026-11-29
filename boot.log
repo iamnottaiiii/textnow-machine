@@ -24,3 +24,5 @@ Tunnel is live: https://airplane-afternoon-sheet-publishing.trycloudflare.com
 [boot 14:10:51Z] first publish done
 [boot 14:10:51Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 14:10:54Z] restore settled: ok
+[boot 14:10:54Z] TextNow app window started
