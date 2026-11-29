@@ -21,3 +21,6 @@ PORT=5900
 [boot 19:13:00Z] screen stack up
 [boot 19:13:00Z] tunnel attempt 1
 Tunnel is live: https://kernel-broadcasting-wires-supplier.trycloudflare.com
+[boot 19:13:06Z] first publish done
+[boot 19:13:06Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
