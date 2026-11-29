@@ -21,3 +21,6 @@ PORT=5900
 [boot 04:06:19Z] screen stack up
 [boot 04:06:19Z] tunnel attempt 1
 Tunnel is live: https://dialogue-editorial-exterior-vinyl.trycloudflare.com
+[boot 04:06:25Z] first publish done
+[boot 04:06:25Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
