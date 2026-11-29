@@ -21,3 +21,6 @@ PORT=5900
 [boot 09:08:29Z] screen stack up
 [boot 09:08:29Z] tunnel attempt 1
 Tunnel is live: https://templates-province-recognition-theory.trycloudflare.com
+[boot 09:08:35Z] first publish done
+[boot 09:08:35Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
