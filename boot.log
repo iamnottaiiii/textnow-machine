@@ -21,3 +21,6 @@ PORT=5900
 [boot 20:26:15Z] screen stack up
 [boot 20:26:15Z] tunnel attempt 1
 Tunnel is live: https://calculated-usd-oct-fence.trycloudflare.com
+[boot 20:26:21Z] first publish done
+[boot 20:26:21Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
