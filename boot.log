@@ -1,4 +1,4 @@
-[boot 00:13:34Z] engine started
+[boot 05:16:24Z] engine started
 
 Running kernel seems to be up-to-date.
 
@@ -12,17 +12,12 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-[boot 00:14:00Z] packages ready
+[boot 05:16:41Z] packages ready
 Tailnet join failed, browsing keeps the datacenter IP
 backend error: invalid key: API key does not exist
 No exit node found on the tailnet, browsing keeps the datacenter IP
-[boot 00:15:41Z] routing settled: datacenter direct
+[boot 05:17:52Z] routing settled: datacenter direct
 PORT=5900
-[boot 00:15:51Z] screen stack up
-[boot 00:15:51Z] tunnel attempt 1
-Tunnel is live: https://assume-safely-harmony-notify.trycloudflare.com
-[boot 00:15:57Z] first publish done
-[boot 00:15:57Z] restore: verifying the saved archive before touching the live home
-Saved profile restored
-[boot 00:16:00Z] restore settled: ok
-[boot 00:16:00Z] TextNow app window started
+[boot 05:18:02Z] screen stack up
+[boot 05:18:02Z] tunnel attempt 1
+Tunnel is live: https://fame-harris-sweet-toolkit.trycloudflare.com
