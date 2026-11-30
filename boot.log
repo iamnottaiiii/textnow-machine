@@ -24,3 +24,5 @@ Tunnel is live: https://isaac-diagnostic-deviation-reuters.trycloudflare.com
 [boot 15:23:13Z] first publish done
 [boot 15:23:13Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 15:23:18Z] restore settled: ok
+[boot 15:23:18Z] TextNow app window started
