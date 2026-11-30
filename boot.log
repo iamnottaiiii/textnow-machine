@@ -24,3 +24,5 @@ Tunnel is live: https://calculated-usd-oct-fence.trycloudflare.com
 [boot 20:26:21Z] first publish done
 [boot 20:26:21Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 20:26:24Z] restore settled: ok
+[boot 20:26:24Z] TextNow app window started
