@@ -21,3 +21,6 @@ PORT=5900
 [boot 10:20:13Z] screen stack up
 [boot 10:20:13Z] tunnel attempt 1
 Tunnel is live: https://will-cited-eligibility-stopping.trycloudflare.com
+[boot 10:20:20Z] first publish done
+[boot 10:20:20Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
