@@ -21,3 +21,6 @@ PORT=5900
 [boot 05:18:02Z] screen stack up
 [boot 05:18:02Z] tunnel attempt 1
 Tunnel is live: https://fame-harris-sweet-toolkit.trycloudflare.com
+[boot 05:18:08Z] first publish done
+[boot 05:18:08Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
