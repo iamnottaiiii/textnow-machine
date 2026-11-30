@@ -24,3 +24,5 @@ Tunnel is live: https://assume-safely-harmony-notify.trycloudflare.com
 [boot 00:15:57Z] first publish done
 [boot 00:15:57Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 00:16:00Z] restore settled: ok
+[boot 00:16:00Z] TextNow app window started
