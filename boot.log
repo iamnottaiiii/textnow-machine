@@ -24,3 +24,5 @@ Tunnel is live: https://watts-yellow-dispatch-grove.trycloudflare.com
 [boot 21:46:03Z] first publish done
 [boot 21:46:03Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 21:46:06Z] restore settled: ok
+[boot 21:46:06Z] TextNow app window started
