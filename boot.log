@@ -1,4 +1,4 @@
-[boot 16:37:24Z] engine started
+[boot 21:41:05Z] engine started
 
 Running kernel seems to be up-to-date.
 
@@ -12,22 +12,12 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-[boot 16:37:54Z] packages ready
+[boot 21:44:38Z] packages ready
 Tailnet join failed, browsing keeps the datacenter IP
 backend error: invalid key: API key does not exist
 No exit node found on the tailnet, browsing keeps the datacenter IP
-[boot 16:39:30Z] routing settled: datacenter direct
+[boot 21:45:47Z] routing settled: datacenter direct
 PORT=5900
-[boot 16:39:39Z] screen stack up
-[boot 16:39:39Z] tunnel attempt 1
-Tunnel attempt 1 produced no address
-2026-12-01T16:39:39Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
-2026-12-01T16:39:39Z INF Requesting new quick Tunnel on trycloudflare.com...
-quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
-[boot 16:40:28Z] tunnel attempt 2
-Tunnel is live: https://nickel-satin-celebrate-russell.trycloudflare.com
-[boot 16:40:37Z] first publish done
-[boot 16:40:37Z] restore: verifying the saved archive before touching the live home
-Saved profile restored
-[boot 16:40:40Z] restore settled: ok
-[boot 16:40:40Z] TextNow app window started
+[boot 21:45:57Z] screen stack up
+[boot 21:45:57Z] tunnel attempt 1
+Tunnel is live: https://watts-yellow-dispatch-grove.trycloudflare.com
