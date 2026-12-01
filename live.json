@@ -1,12 +1,12 @@
 {
-  "url": "https://too-closure-treasury-americans.trycloudflare.com/vnc.html?autoconnect=true&password=bjvfi-live&resize=scale",
+  "url": "https://nickel-satin-celebrate-russell.trycloudflare.com/vnc.html?autoconnect=true&password=bjvfi-live&resize=scale",
   "started": "2026-11-20T16:18:58.181651+00:00",
-  "heartbeat": "2026-12-01T16:37:09.799533+00:00",
+  "heartbeat": "2026-12-01T16:40:35.528463+00:00",
   "state": "live",
   "build": "textnow-machine",
-  "restore": "ok",
+  "restore": "pending",
   "ts": "datacenter direct",
   "peers": "none",
-  "chain": "dispatch to iamnottaiiii/textnow-machine at 2026-12-01T16:36:59Z UTC, HTTP 204",
-  "ip": "68.220.173.115"
+  "chain": "pending: self-dispatch fires at 300 minutes",
+  "ip": "172.172.159.176"
 }
