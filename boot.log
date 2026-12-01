@@ -29,3 +29,5 @@ Tunnel is live: https://nickel-satin-celebrate-russell.trycloudflare.com
 [boot 16:40:37Z] first publish done
 [boot 16:40:37Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 16:40:40Z] restore settled: ok
+[boot 16:40:40Z] TextNow app window started
