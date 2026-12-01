@@ -26,3 +26,6 @@ Tunnel attempt 1 produced no address
 quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
 [boot 01:30:12Z] tunnel attempt 2
 Tunnel is live: https://those-pose-royalty-expressions.trycloudflare.com
+[boot 01:30:18Z] first publish done
+[boot 01:30:18Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
