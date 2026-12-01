@@ -31,3 +31,6 @@ Tunnel attempt 2 produced no address
 quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
 [boot 06:34:06Z] tunnel attempt 3
 Tunnel is live: https://supplied-variation-beliefs-clock.trycloudflare.com
+[boot 06:34:12Z] first publish done
+[boot 06:34:12Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
