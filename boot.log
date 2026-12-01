@@ -34,3 +34,5 @@ Tunnel is live: https://supplied-variation-beliefs-clock.trycloudflare.com
 [boot 06:34:12Z] first publish done
 [boot 06:34:12Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 06:34:16Z] restore settled: ok
+[boot 06:34:16Z] TextNow app window started
