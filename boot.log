@@ -21,3 +21,6 @@ PORT=5900
 [boot 11:36:49Z] screen stack up
 [boot 11:36:49Z] tunnel attempt 1
 Tunnel is live: https://too-closure-treasury-americans.trycloudflare.com
+[boot 11:36:54Z] first publish done
+[boot 11:36:54Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
