@@ -1,4 +1,4 @@
-[boot 20:23:43Z] engine started
+[boot 01:26:55Z] engine started
 
 Running kernel seems to be up-to-date.
 
@@ -12,17 +12,17 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-[boot 20:24:56Z] packages ready
+[boot 01:27:34Z] packages ready
 Tailnet join failed, browsing keeps the datacenter IP
 backend error: invalid key: API key does not exist
 No exit node found on the tailnet, browsing keeps the datacenter IP
-[boot 20:26:06Z] routing settled: datacenter direct
+[boot 01:29:15Z] routing settled: datacenter direct
 PORT=5900
-[boot 20:26:15Z] screen stack up
-[boot 20:26:15Z] tunnel attempt 1
-Tunnel is live: https://calculated-usd-oct-fence.trycloudflare.com
-[boot 20:26:21Z] first publish done
-[boot 20:26:21Z] restore: verifying the saved archive before touching the live home
-Saved profile restored
-[boot 20:26:24Z] restore settled: ok
-[boot 20:26:24Z] TextNow app window started
+[boot 01:29:23Z] screen stack up
+[boot 01:29:23Z] tunnel attempt 1
+Tunnel attempt 1 produced no address
+2026-12-01T01:29:23Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-01T01:29:23Z INF Requesting new quick Tunnel on trycloudflare.com...
+quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
+[boot 01:30:12Z] tunnel attempt 2
+Tunnel is live: https://those-pose-royalty-expressions.trycloudflare.com
