@@ -21,3 +21,6 @@ PORT=5900
 [boot 23:03:31Z] screen stack up
 [boot 23:03:31Z] tunnel attempt 1
 Tunnel is live: https://verification-merger-anticipated-resumes.trycloudflare.com
+[boot 23:03:36Z] first publish done
+[boot 23:03:36Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
