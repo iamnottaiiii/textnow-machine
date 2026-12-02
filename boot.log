@@ -21,3 +21,6 @@ PORT=5900
 [boot 12:58:36Z] screen stack up
 [boot 12:58:36Z] tunnel attempt 1
 Tunnel is live: https://has-breath-pork-communications.trycloudflare.com
+[boot 12:58:42Z] first publish done
+[boot 12:58:42Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
