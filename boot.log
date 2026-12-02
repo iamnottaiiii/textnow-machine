@@ -21,3 +21,6 @@ PORT=5900
 [boot 18:01:14Z] screen stack up
 [boot 18:01:14Z] tunnel attempt 1
 Tunnel is live: https://jacksonville-feof-asking-mouth.trycloudflare.com
+[boot 18:01:20Z] first publish done
+[boot 18:01:20Z] restore: verifying the saved archive before touching the live home
+Saved profile restored
