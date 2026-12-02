@@ -24,3 +24,5 @@ Tunnel is live: https://has-breath-pork-communications.trycloudflare.com
 [boot 12:58:42Z] first publish done
 [boot 12:58:42Z] restore: verifying the saved archive before touching the live home
 Saved profile restored
+[boot 12:58:45Z] restore settled: ok
+[boot 12:58:45Z] TextNow app window started
