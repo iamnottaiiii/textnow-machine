@@ -1,12 +1,12 @@
 {
-  "url": "https://verification-merger-anticipated-resumes.trycloudflare.com/vnc.html?autoconnect=true&password=bjvfi-live&resize=scale",
+  "url": "",
   "started": "2026-11-20T16:18:58.181651+00:00",
-  "heartbeat": "2026-12-03T04:03:51.654216+00:00",
-  "state": "live",
+  "heartbeat": "2026-12-03T04:08:18.108833+00:00",
+  "state": "tunnel-failed",
   "build": "textnow-machine",
-  "restore": "ok",
+  "restore": "pending",
   "ts": "datacenter direct",
   "peers": "none",
-  "chain": "dispatch to iamnottaiiii/textnow-machine at 2026-12-03T04:03:41Z UTC, HTTP 204",
-  "ip": "57.154.218.168"
+  "chain": "pending: self-dispatch fires at 300 minutes",
+  "ip": "172.184.210.218"
 }

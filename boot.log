@@ -1,4 +1,4 @@
-[boot 23:01:49Z] engine started
+[boot 04:04:09Z] engine started
 
 Running kernel seems to be up-to-date.
 
@@ -12,17 +12,26 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
-[boot 23:02:09Z] packages ready
+[boot 04:04:28Z] packages ready
 Tailnet join failed, browsing keeps the datacenter IP
 backend error: invalid key: API key does not exist
 No exit node found on the tailnet, browsing keeps the datacenter IP
-[boot 23:03:21Z] routing settled: datacenter direct
+[boot 04:05:39Z] routing settled: datacenter direct
 PORT=5900
-[boot 23:03:31Z] screen stack up
-[boot 23:03:31Z] tunnel attempt 1
-Tunnel is live: https://verification-merger-anticipated-resumes.trycloudflare.com
-[boot 23:03:36Z] first publish done
-[boot 23:03:36Z] restore: verifying the saved archive before touching the live home
-Saved profile restored
-[boot 23:03:40Z] restore settled: ok
-[boot 23:03:40Z] TextNow app window started
+[boot 04:05:50Z] screen stack up
+[boot 04:05:50Z] tunnel attempt 1
+Tunnel attempt 1 produced no address
+2026-12-03T04:05:50Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-03T04:05:50Z INF Requesting new quick Tunnel on trycloudflare.com...
+quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
+[boot 04:06:39Z] tunnel attempt 2
+Tunnel attempt 2 produced no address
+2026-12-03T04:06:39Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-03T04:06:39Z INF Requesting new quick Tunnel on trycloudflare.com...
+quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
+[boot 04:07:28Z] tunnel attempt 3
+Tunnel attempt 3 produced no address
+2026-12-03T04:07:28Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-03T04:07:28Z INF Requesting new quick Tunnel on trycloudflare.com...
+quick tunnel provisioning failed with status 429: [10000] Tunnelstore request failed
+Tunnel did not come up after 3 attempts
